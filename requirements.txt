@@ -1,0 +1,7 @@
+langchain_nvidia_ai_endpoints
+langchain
+langchain_community
+python-dotenv
+faiss-cpu
+streamlit
+pypdf
